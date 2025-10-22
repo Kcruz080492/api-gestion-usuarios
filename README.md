@@ -164,7 +164,7 @@ api-usuarios/
 
 ## 👨 Autor
 
-Karla Cecilia Cruz de González 
+Karla Cecilia Cruz de González -
 Dinora Elizabeth Sanchez de Morales
 
 ##  Licencia
